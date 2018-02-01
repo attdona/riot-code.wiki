@@ -12,7 +12,7 @@ NOTE: For Windows platform riot-code works if [these instructions](https://githu
 
 * Start Visual Studio Code and install [C/C++ extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools) and [riot-code](https://marketplace.visualstudio.com/items?itemName=attdona.riot).
 
-* Open RIOT directory (File->Open Folder ...)
+* Open RIOT directory `(File->Open Folder ...)`
 
 * Configure the parameters according to your environment:
 
