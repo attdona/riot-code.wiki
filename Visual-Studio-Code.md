@@ -4,7 +4,7 @@
 
 A working RIOT build environment is the only prerequisite. Just be sure that `make` command compiles successfully:
 
-    RIOT-DIR-WITH-MAKEFILE> make BOARD=your-board # must run succesfully
+    RIOT-DIR-WITH-MAKEFILE> make BOARD=your-board # must run successfully
 
 NOTE: For Windows platform riot-code works if [these instructions](https://github.com/RIOT-OS/RIOT/wiki/Build-RIOT-on-Windows-OS) are followed. 
 
