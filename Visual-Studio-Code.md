@@ -1,0 +1,40 @@
+# Riot-Code
+
+[Riot-Code](https://marketplace.visualstudio.com/items?itemName=attdona.riot) extension helps to setup quickly and easy a RIOT development environment for [Visual Studio Code](https://code.visualstudio.com/).
+
+A working RIOT build environment is the only prerequisite. Just be sure that `make` command compiles successfully:
+
+    RIOT-DIR-WITH-MAKEFILE> make BOARD=your-board # must run succesfully
+
+NOTE: For Windows platform riot-code works if [these instructions](https://github.com/RIOT-OS/RIOT/wiki/Build-RIOT-on-Windows-OS) are followed. 
+
+## Getting Started
+
+* Start Visual Studio Code and install [C/C++ extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools) and [riot-code](https://marketplace.visualstudio.com/items?itemName=attdona.riot).
+
+* Open RIOT directory (File->Open Folder ...)
+
+* Configure the parameters according to your environment:
+
+   * Select `File->Preferences->Settings...` or simply `Ctrl+,` 
+   * Type `riot` in the search box for getting the `RIOT-OS` section
+   * Edit and save the parameters (pay attention to `board`, `compiler`, `build_dir`)
+
+
+
+**Just for the first time**: `(Ctrl+Shift+P)` and run `Riot Init` command.
+
+After a few seconds you will see two files in the file Explorer view:
+
+1. `.vscode/tasks.json`
+1. `.vscode/c_cpp_properties.json`   
+
+Congrats, Your workspace is ready!
+
+`Task->Run Tasks...` and the `clean`, `build` and `flash` development commands are available.
+
+## Contribute
+
+[riot-code](https://github.com/attdona/riot-code) is baby project, it must be looked after with bugs, stars, wishes and Pull Requests!
+
+
