@@ -33,6 +33,8 @@ Congrats, Your workspace is ready!
 
 `Task->Run Tasks...` and the `clean`, `build` and `flash` development commands are available.
 
+`Ctrl+Shift+B` is the default shortcut for building.
+
 ## Contribute
 
 [riot-code](https://github.com/attdona/riot-code) is baby project, it must be looked after with bugs, stars, wishes and Pull Requests!
