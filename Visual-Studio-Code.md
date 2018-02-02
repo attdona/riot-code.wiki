@@ -6,7 +6,7 @@ A working RIOT build environment is the only prerequisite. Just be sure that `ma
 
     RIOT-DIR-WITH-MAKEFILE> make BOARD=your-board # must run successfully
 
-NOTE: For Windows platform riot-code works if [these instructions](https://github.com/RIOT-OS/RIOT/wiki/Build-RIOT-on-Windows-OS) was followed. 
+NOTE For Windows users: riot-code works if [these instructions](https://github.com/RIOT-OS/RIOT/wiki/Build-RIOT-on-Windows-OS) are followed. 
 
 ## Getting Started
 
@@ -37,6 +37,6 @@ Congrats, Your workspace is ready!
 
 ## Contribute
 
-[riot-code](https://github.com/attdona/riot-code) is just born, it must be feeded with bugs, stars, wishes and Pull Requests!
+[riot-code](https://github.com/attdona/riot-code) has just been born: it must be feeded with bugs, stars, wishes and Pull Requests!
 
 
