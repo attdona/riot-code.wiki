@@ -6,7 +6,7 @@ A working RIOT build environment is the only prerequisite. Just be sure that `ma
 
     RIOT-DIR-WITH-MAKEFILE> make BOARD=your-board # must run successfully
 
-NOTE For Windows users: riot-code works if [these instructions](https://github.com/RIOT-OS/RIOT/wiki/Build-RIOT-on-Windows-OS) are followed. 
+NOTE For Windows users: follow [these instructions](https://github.com/RIOT-OS/RIOT/wiki/Build-RIOT-on-Windows-OS) for setting up a conformant build environment. 
 
 ## Getting Started
 
