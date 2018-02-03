@@ -37,6 +37,6 @@ Congrats, Your workspace is ready!
 
 ## Contribute
 
-[riot-code](https://github.com/attdona/riot-code) has just been born: it must be feeded with bugs, stars, wishes and Pull Requests!
+[riot-code](https://github.com/attdona/riot-code) has just been born: it must be feeded with bugs, stars and wishes!
 
 
