@@ -16,8 +16,6 @@ This is the relevant subset of `settings.json` vscode configuration related to c
         80,
         120
     ],
-    "vetur.format.defaultFormatter.js": "vscode-typescript",
-    "vetur.format.defaultFormatter.html": "js-beautify-html",
     "javascript.format.insertSpaceBeforeFunctionParenthesis": true,
     "prettier.disableLanguages": [
 
@@ -27,7 +25,6 @@ This is the relevant subset of `settings.json` vscode configuration related to c
     "prettier.trailingComma": "all",
     "prettier.arrowParens": "always",
     "files.trimTrailingWhitespace": true,
-    "vetur.format.defaultFormatter.ts": "vscode-typescript",
     "[typescript]": {
         "editor.defaultFormatter": "esbenp.prettier-vscode",
         "editor.formatOnSave": true,
